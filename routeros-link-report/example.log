@@ -1,0 +1,6 @@
+2026-03-01 23:59:40 interface,info ether1 link down
+2026-03-01 23:59:45 interface,info ether2 link down
+2026-03-02 00:00:10 interface,info ether1 link up (speed 1G, full duplex)
+2026-03-02 00:01:00 system,info clock synchronized
+2026-03-02 00:02:00 interface,info ether1 link down
+2026-03-02 00:02:12 interface,info ether1 link up
