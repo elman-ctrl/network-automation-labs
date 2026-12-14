@@ -1,0 +1,5 @@
+vlan,name,clients
+10,Office,48
+20,Guest,90
+30,Voice,20
+40,Management,8
