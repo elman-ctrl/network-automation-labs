@@ -7,8 +7,8 @@ Which switch port needs attention after a night shift? This offline Python CLI p
 Python 3.10+ is sufficient. No router access or packages required.
 
 ```sh
-python3 report.py example.log
-python3 report.py example.log --json
+python3 report.py ../../template/example.log
+python3 report.py ../../template/example.log --json
 python3 -m unittest -v
 ```
 

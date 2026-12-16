@@ -10,7 +10,7 @@ def events(*states):
 
 class LinkTests(unittest.TestCase):
     def test_interleaved_midnight(self):
-        result = summarize(Path("example.log").read_text().splitlines())
+        result = summarize((Path(__file__).resolve().parents[2] / "template/example.log").read_text().splitlines())
         ports = result["interfaces"]
         self.assertEqual(ports["ether1"], dict(completed=2, seconds=42,
                                                longest=30, down_since=None))

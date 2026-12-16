@@ -1,0 +1,12 @@
+{
+  "name": "network-automation-labs",
+  "private": true,
+  "packageManager": "pnpm@10.28.2",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "python -m unittest discover -s frontend/vlan-planner -v && python -m unittest discover -s frontend/routeros-link-report -v",
+    "demo": "python frontend/vlan-planner/plan.py 10.42.0.0/24 template/example.csv && python frontend/routeros-link-report/report.py template/example.log"
+  }
+}

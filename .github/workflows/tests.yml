@@ -14,6 +14,6 @@ jobs:
         with:
           python-version: ${{ matrix.python }}
       - run: python -m unittest -v
-        working-directory: vlan-planner
+        working-directory: frontend/vlan-planner
       - run: python -m unittest -v
-        working-directory: routeros-link-report
+        working-directory: frontend/routeros-link-report

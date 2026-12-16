@@ -3,3 +3,9 @@ __pycache__/
 *.log
 !example.log
 .env
+
+node_modules/
+.env.local
+dist/
+.pnpm-store/
+!.env.example

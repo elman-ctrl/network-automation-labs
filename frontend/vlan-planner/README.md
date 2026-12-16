@@ -5,8 +5,8 @@ Plan a branch office inside one IPv4 block. A CSV inventory becomes a Markdown h
 ## Try the four-VLAN example
 
 ```sh
-python3 plan.py 10.42.0.0/24 example.csv
-python3 plan.py 10.42.0.0/24 example.csv --json
+python3 plan.py 10.42.0.0/24 ../../template/example.csv
+python3 plan.py 10.42.0.0/24 ../../template/example.csv --json
 python3 -m unittest -v
 ```
 
